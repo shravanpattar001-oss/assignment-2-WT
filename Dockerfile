@@ -3,7 +3,7 @@ FROM dunglas/frankenphp:1-php8.4-alpine
 WORKDIR /app
 
 COPY Caddyfile /etc/caddy/Caddyfile
-COPY public ./public
+COPY index.php process.php style.css script.js ./
 
 ENV PORT=80
 
